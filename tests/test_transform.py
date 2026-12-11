@@ -1,7 +1,7 @@
 """Tests unitaires des règles métier (app/transform.py)."""
-from app.transform import clean_order
 import pytest
-from app.transform import InvalidOrder
+
+from app.transform import InvalidOrder, clean_order
 
 
 def test_cas_nominal():
